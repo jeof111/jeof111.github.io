@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CMYHA5HWYJ.com.burnbattle.app"],
+        "components": [
+          { "/": "/burn-battle-invite" },
+          { "/": "/burn-battle-invite/*" }
+        ]
+      }
+    ]
+  }
+}
